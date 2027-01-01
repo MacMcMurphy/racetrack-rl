@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.DS_Store
+
+# made by training
+best.npz
+learner.npz
+logs/
+versions/
+results*.csv
+results.png
+comparison.csv
